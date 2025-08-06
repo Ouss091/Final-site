@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>منصة الأستاذ بالأقسام الخاصة</title>
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f9f9f9; margin: 0; padding: 0; direction: rtl; }
+    header { background-color: #0b5394; color: white; padding: 1rem; text-align: center; }
+    main { padding: 2rem; max-width: 900px; margin: auto; }
+    section { background: white; padding: 1.5rem; border-radius: 10px; margin-bottom: 2rem; box-shadow: 0 0 10px rgba(0,0,0,0.05); }
+    h2 { color: #0b5394; margin-top: 0; }
+    label { font-weight: bold; display: block; margin-top: 1rem; }
+    input, textarea, select { width: 100%; padding: 0.5rem; margin-top: 0.5rem; border-radius: 5px; border: 1px solid #ccc; }
+    button { margin-top: 1.5rem; padding: 0.8rem 2rem; background: #0b5394; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    .student-list { display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>منصة الأستاذ بالأقسام الخاصة</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>معلومات الأستاذ</h2>
+      <label>الاسم:</label>
+      <input type="text" placeholder="مثال: أحمد">
+
+      <label>اللقب:</label>
+      <input type="text" placeholder="مثال: بن يوسف">
+
+      <label>التخصص:</label>
+      <input type="text" placeholder="مثال: تربية خاصة">
+
+      <label>المدرسة:</label>
+      <input type="text" placeholder="مثال: مدرسة التضامن - الجزائر">
+    </section>
+
+    <section>
+      <h2>معلومات القسم</h2>
+      <label>السنة الدراسية:</label>
+      <input type="text" placeholder="مثال: السنة الثانية">
+
+      <label>اسم القسم:</label>
+      <input type="text" placeholder="مثال: قسم أ">
+      <button onclick="showStudents()">تأكيد القسم</button>
+    </section>
+
+    <section id="students-section" class="student-list">
+      <h2>قائمة التلاميذ</h2>
+      <label>اسم التلميذ:</label>
+      <input type="text" placeholder="مثال: ياسين بوشارب">
+
+      <label>اسم الولي:</label>
+      <input type="text" placeholder="مثال: محمد بوشارب">
+
+      <label>مكان الازدياد:</label>
+      <input type="text" placeholder="مثال: الجزائر العاصمة">
+
+      <label>نوع التوحد / المرض:</label>
+      <input type="text" placeholder="مثال: توحد متوسط">
+
+      <label>ملاحظات الأستاذ:</label>
+      <textarea rows="4" placeholder="أدخل التقييم الأسبوعي هنا..."></textarea>
+
+      <button>حفظ التلميذ</button>
+    </section>
+  </main>
+
+  <script>
+    function showStudents() {
+      document.getElementById('students-section').style.display = 'block';
+      window.scrollTo(0, document.body.scrollHeight);
+    }
+  </script>
+</body>
+</html>
